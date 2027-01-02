@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppFunctionAppMetadata
+    xmlns:appfn="http://schemas.android.com/apk/androidx.appfunctions"
+    appfn:instructions="Vynara Pro is a procedural 3D builder. First call getVynaraContract to read the Three.js r170 step protocol (THREE, root, state, helpers), optionally call clearScene for a new model, call addBuildStep sequentially for each part, and call finishBuild when complete."
+    appfn:displayDescription="@string/vynara_appfn_display_desc" />
