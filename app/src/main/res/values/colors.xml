@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vynara_bg">#090C12</color>
+    <color name="vynara_elevated">#111621</color>
+    <color name="vynara_card">#151B28</color>
+    <color name="vynara_accent">#38BDF8</color>
+    <color name="vynara_accent_secondary">#6366F1</color>
+    <color name="vynara_text">#EEF2F9</color>
+    <color name="vynara_text_muted">#94A3B8</color>
+</resources>
