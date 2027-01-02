@@ -1,0 +1,6 @@
+{
+  "name": "Vynara Pro",
+  "description": "Live AI procedural 3D builder with direct API Key mode, Gemini Tasks MCP bridge via ngrok, and native Android 16+ AppFunctions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
