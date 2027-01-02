@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimal geometric isometric 3D cube + V monogram (inside 66dp safe zone) -->
+    <!-- Top facet -->
+    <path
+        android:pathData="M54,28 L77,41 L54,54 L31,41 Z"
+        android:fillColor="#38BDF8" />
+    <!-- Left facet -->
+    <path
+        android:pathData="M31,41 L54,54 L54,80 L31,67 Z"
+        android:fillColor="#0284C7" />
+    <!-- Right facet -->
+    <path
+        android:pathData="M77,41 L54,54 L54,80 L77,67 Z"
+        android:fillColor="#6366F1" />
+    <!-- Crisp minimal V chevron cutout/highlight on front edges -->
+    <path
+        android:pathData="M38.5,45.2 L54,71.5 L69.5,45.2 L63.5,41.8 L54,58.2 L44.5,41.8 Z"
+        android:fillColor="#F0F9FF" />
+    <!-- Fine edge crest line -->
+    <path
+        android:pathData="M54,28 L77,41 L54,54 L31,41 Z"
+        android:strokeColor="#BAE6FD"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round" />
+</vector>
